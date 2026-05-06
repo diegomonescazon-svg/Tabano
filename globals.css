@@ -1,0 +1,325 @@
+/* 
+ * VARIABLES DE MARCA TÁBANO
+ * Manual de Marca v1.1
+ */
+
+:root {
+  /* PALETA CROMÁTICA EXACTA */
+  --color-tinta: #1A1A1A;
+  --color-rojo-rubrica: #8B1E2D;
+  --color-oro: #B8893E;
+  --color-azul-lapis: #2C3E66;
+  --color-pergamino: #F4EFE4;
+  --color-piedra: #6B6358;
+  --color-tinta-clara: #4A4441;
+
+  /* NEUTROS ADICIONALES */
+  --color-blanco: #FFFFFF;
+  --color-gris-claro: #F8F7F4;
+  --color-borde: #E8E3D6;
+
+  /* TAMAÑOS */
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+  --spacing-4xl: 80px;
+
+  /* BORDES */
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+
+  /* SOMBRAS */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
+
+  /* TRANSICIONES */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 350ms ease;
+}
+
+/* TIPOGRAFÍAS DE GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap');
+
+/* RESET Y BASE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'EB Garamond', 'Georgia', serif;
+  color: var(--color-tinta);
+  background-color: var(--color-blanco);
+  line-height: 1.6;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+/* TIPOGRAFÍA DE ENCABEZADOS */
+h1 {
+  font-family: 'Cinzel', 'Georgia', serif;
+  font-size: 72px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--color-tinta);
+}
+
+h2 {
+  font-family: 'Cormorant Garamond', 'Georgia', serif;
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--color-tinta);
+  margin-bottom: var(--spacing-lg);
+}
+
+h3 {
+  font-family: 'Cormorant Garamond', 'Georgia', serif;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--color-tinta);
+  margin-bottom: var(--spacing-md);
+}
+
+h4 {
+  font-family: 'Cormorant Garamond', 'Georgia', serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--color-tinta);
+}
+
+p {
+  line-height: 1.8;
+  margin-bottom: var(--spacing-md);
+}
+
+strong {
+  font-weight: 600;
+  color: var(--color-tinta);
+}
+
+em, i {
+  font-style: italic;
+  font-family: 'EB Garamond', 'Georgia', serif;
+}
+
+/* ENLACES */
+a {
+  color: var(--color-tinta);
+  text-decoration: none;
+  transition: color var(--transition-base);
+  border-bottom: 1px solid transparent;
+}
+
+a:hover {
+  color: var(--color-rojo-rubrica);
+  border-bottom-color: var(--color-oro);
+}
+
+/* LISTAS */
+ul {
+  list-style: none;
+}
+
+li {
+  margin-bottom: var(--spacing-sm);
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+}
+
+/* SECCIONES */
+section {
+  padding: var(--spacing-4xl) 0;
+  border-bottom: 1px solid var(--color-oro);
+}
+
+section:last-of-type {
+  border-bottom: none;
+}
+
+/* FILETE DECORATIVO */
+.divider {
+  width: 60px;
+  height: 1px;
+  background: var(--color-oro);
+  margin: var(--spacing-lg) auto;
+}
+
+/* CÓDIGOS Y TEXTOS TÉCNICOS */
+code {
+  font-family: 'Inter', 'Courier New', monospace;
+  font-size: 14px;
+  background: var(--color-pergamino);
+  padding: 2px 6px;
+  border-radius: var(--border-radius-sm);
+  color: var(--color-tinta-clara);
+}
+
+/* BLOCKQUOTES */
+blockquote {
+  border-left: 3px solid var(--color-oro);
+  padding-left: var(--spacing-lg);
+  margin-left: var(--spacing-lg);
+  color: var(--color-tinta-clara);
+  font-style: italic;
+  font-family: 'EB Garamond', 'Georgia', serif;
+}
+
+/* TABLAS */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: var(--spacing-lg) 0;
+  font-size: 14px;
+}
+
+th {
+  background: var(--color-pergamino);
+  padding: var(--spacing-md);
+  text-align: left;
+  font-weight: 600;
+  color: var(--color-tinta);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+td {
+  padding: var(--spacing-md);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 48px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  .container {
+    padding: 0 var(--spacing-md);
+  }
+
+  section {
+    padding: var(--spacing-2xl) 0;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 32px;
+    letter-spacing: 1px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
+
+  body {
+    font-size: 15px;
+  }
+}
+
+/* ACCESIBILIDAD */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* ANIMACIONES */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn var(--transition-base);
+}
+
+.slide-up {
+  animation: slideUp var(--transition-base);
+}
+
+/* SELECCIÓN */
+::selection {
+  background-color: var(--color-rojo-rubrica);
+  color: var(--color-blanco);
+}
+
+::-moz-selection {
+  background-color: var(--color-rojo-rubrica);
+  color: var(--color-blanco);
+}
+
+/* SCROLL BAR */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-gris-claro);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-oro);
+  border-radius: var(--border-radius-sm);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-rojo-rubrica);
+}

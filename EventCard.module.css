@@ -1,0 +1,207 @@
+/* components/Cards/EventCard.module.css */
+
+.card {
+  background: var(--color-blanco);
+  border: 1px solid var(--color-oro);
+  border-left-width: 4px;
+  border-radius: var(--border-radius-md);
+  padding: var(--spacing-lg);
+  transition: all var(--transition-base);
+  position: relative;
+  overflow: hidden;
+}
+
+.card.proximo {
+  border-left-color: var(--color-rojo-rubrica);
+}
+
+.card['en-curso'] {
+  border-left-color: var(--color-azul-lapis);
+}
+
+.card.archivado {
+  border-left-color: var(--color-piedra);
+  opacity: 0.85;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.titulo {
+  font-family: 'Cormorant Garamond', 'Georgia', serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-tinta);
+  line-height: 1.3;
+  flex: 1;
+  margin: 0;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+}
+
+.badge.proximo {
+  background: rgba(139, 30, 45, 0.1);
+  color: var(--color-rojo-rubrica);
+}
+
+.badge['en-curso'] {
+  background: rgba(44, 62, 102, 0.1);
+  color: var(--color-azul-lapis);
+}
+
+.badge.archivado {
+  background: rgba(107, 99, 88, 0.1);
+  color: var(--color-piedra);
+}
+
+.meta {
+  background: var(--color-pergamino);
+  padding: var(--spacing-md);
+  border-radius: var(--border-radius-sm);
+  margin-bottom: var(--spacing-md);
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: var(--color-tinta);
+}
+
+.meta p {
+  margin: 4px 0;
+  font-size: 12px;
+}
+
+.meta p:first-child {
+  font-weight: 600;
+}
+
+.descripcion {
+  font-family: 'EB Garamond', 'Georgia', serif;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--color-tinta);
+  margin-bottom: var(--spacing-md);
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-md);
+  border-top: 1px solid var(--color-borde);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color: var(--color-piedra);
+}
+
+.info span {
+  display: block;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-blanco);
+  background: var(--color-rojo-rubrica);
+  border: 1px solid var(--color-rojo-rubrica);
+  border-radius: var(--border-radius-sm);
+  text-decoration: none;
+  transition: all var(--transition-base);
+  white-space: nowrap;
+}
+
+.button:hover {
+  background: transparent;
+  color: var(--color-rojo-rubrica);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: var(--spacing-md);
+  padding-top: var(--spacing-md);
+  border-top: 1px solid var(--color-borde);
+}
+
+.tag {
+  display: inline-block;
+  padding: 4px 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  background: var(--color-pergamino);
+  color: var(--color-tinta);
+  border-radius: 16px;
+  border: 1px solid var(--color-oro);
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .card {
+    padding: var(--spacing-md);
+  }
+
+  .header {
+    flex-direction: column;
+  }
+
+  .titulo {
+    font-size: 18px;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .titulo {
+    font-size: 16px;
+  }
+
+  .meta {
+    padding: var(--spacing-sm);
+  }
+
+  .meta p {
+    font-size: 11px;
+  }
+
+  .descripcion {
+    font-size: 14px;
+  }
+}
